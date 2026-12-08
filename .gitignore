@@ -1,0 +1,7 @@
+# jduc-12b84a
+composer.lock
+vendor/
+*.log
+__pycache__/
+Thumbs.db
+# ezv3-b3fb
